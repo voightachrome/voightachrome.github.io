@@ -15,18 +15,61 @@
         href="https://raw.githubusercontent.com/voightachrome/voightachrome.github.io/refs/heads/main/Nichijou%20Logo%20(1).ico">
 
   <style>
-    /*==== Font ====*/ 
-    @font-face {
-      font-family: 'Palatinas';
-      src: url('fonts/Palatino-Italic.ttf') format('ttf');
-      font-weight: normal;
-      font-style: normal;
-      font-display: swap;
-    }
+    /*==== Font ====*/
+@font-face {
+  font-family: 'Palatino';
+  src: url('fonts/Palatino.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Palatino';
+  src: url('fonts/Palatino-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+    
+@font-face {
+  font-family: 'Palatino';
+  src: url('fonts/Palatino-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+    
+@font-face {
+  font-family: 'Palatino';
+  src: url('fonts/Palatino-Bold-Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Palatino';
+  src: url('fonts/Palatino-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Small caps */
+@font-face {
+  font-family: 'Palatino SC';
+  src: url('fonts/Palatino-SC.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.small-caps { font-family: 'Palatino SC', 'Palatino', serif; }
 
     /*==== Layout ====*/ 
     body {
-      font-family: 'Palatinas', "Times New Roman", Tinos, serif;
+      font-family: 'Palatino', "Times New Roman", Tinos, serif;
       background: #fff;
       color: #333;
       line-height: 1.6;
