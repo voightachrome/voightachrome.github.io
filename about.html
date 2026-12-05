@@ -15,14 +15,49 @@
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
   <style>
-    @font-face {
-      font-family: 'Constantia';
-      src: url('fonts/constantia.woff2') format('woff2'),
-           url('fonts/constantia.woff')  format('woff');
-      font-weight: normal;
-      font-style: normal;
-      font-display: swap;
-    }
+  /*==== Font ====*/
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+    
+/* Small caps */
+@font-face {
+  font-family: 'Palatino SC';
+  src: url('fonts/Palatino-SC.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.small-caps { font-family: 'Palatino SC', serif; }
 
     html, body {
       height: 100%;
@@ -33,7 +68,7 @@
     }
 
     body {
-      font-family: 'Constantia', Georgia, serif;
+      font-family: 'Pagella', "Times New Roman", Tinos, serif;
       background-color: #f5f5f5;
       color: #000;
       display: flex;
