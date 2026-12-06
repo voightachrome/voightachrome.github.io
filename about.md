@@ -4,7 +4,7 @@ Hi! My name is Samuel, I study [undergraduate-level philosophy @ *York Universit
 Three questions arise whenever I tell a person that I study philosophy: 
 
 
-*1) What are my interests within philosophy?*
+***1) What are my interests within philosophy?***
 
 
 I can answer this question in academic and non-academic terms. I’ll do both. (Side note: I have interests in a lot more than this, i am only in undergrad after all, but this is just what I care about the most right now)
@@ -31,7 +31,7 @@ I can answer this question in academic and non-academic terms. I’ll do both. (
 - Philosophy is really interesting, it gives me the tools to understand the world and my experiences, and it gives me the space to think about a vast number of questions that have been bugging me since I was a child. I also do think that philosophy has the power to change the world, and as i mentioned previously, to motivate others to transform themselves within their situations. Socrates within the Apology acts as a "gadfly" to stir the athenians to reason and question their dogmas and presuppositions. I think that even today, philosophy is still needed to fufill the same purpose.
 
 
-**3) What am i going to do with a philosophy degree?**
+***3) What am i going to do with a philosophy degree?***
 
 
 - This i dont know, I guess the path of least resistance is to go to graduate school, or become a lawyer. I am pretty set on doing a masters after my undergraduate degree is complete. But after that I am not sure! Keeping options open!
