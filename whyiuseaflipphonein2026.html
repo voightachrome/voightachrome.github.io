@@ -12,14 +12,49 @@
 <link rel="icon" type="image/x-icon" href="https://raw.githubusercontent.com/voightachrome/voightachrome.github.io/refs/heads/main/Nichijou%20Logo%20(1).ico">
   <style>
     /*==== Font ====*/
-    @font-face {
-      font-family: 'Constantia';
-      src: url('fonts/constantia.woff2') format('woff2'),
-           url('fonts/constantia.woff')  format('woff');
-      font-weight: normal;
-      font-style: normal;
-      font-display: swap;
-    }
+  @font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pagella';
+  src: url('fonts/tex-gyre-pagella.bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+    
+/* Small caps */
+@font-face {
+  font-family: 'Palatino SC';
+  src: url('fonts/Palatino-SC.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.small-caps { font-family: 'Palatino SC', serif; }
+
    
     *, *::before, *::after {
       margin: 0;
@@ -30,7 +65,7 @@
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
     /*==== Layout ====*/
-    body { font-family: 'Constantia', "Times New Roman", Tinos, serif; background: #fff; color: #333; line-height: 1.6; display: flex; justify-content: center; padding: 20px; min-height: 100vh; }
+      body { font-family: 'Pagella', "Times New Roman", Tinos, serif; background: #fff; color: #333; line-height: 1.6; display: flex; justify-content: center; padding: 20px; min-height: 100vh; }
     .container { width: 100%; max-width: 800px; }
 
     /*==== Header ====*/
