@@ -25,7 +25,7 @@ If you are interested in learning more about the technical aspects of using a du
 
 I would now like to shift my attention to respond to potential questions or worries about using a dumbphone, as well as some criticisms i have heard.
 
-## Just Develop Self-Control!
+## _Just Develop Self-Control!_
 To me, the people who raise this criticism do not understand the lengths to which tech companies have gone to keep us on our phones for as long as possible. For them, the goal of a smartphone is to keep you on it as much as possible, so you spend more time on certain apps (like Instagram, TikTok, Snapchat, etc.) and, in turn, see more ads. That’s how they make money, and because of this, tech companies have put billions into making smartphones more addictive, and it’s working. So, it doesn’t seem that telling someone who’s addicted to their phone just to develop self-control is an appropriate answer. It’s akin to telling someone who’s going through cigarette/vape addiction to just develop self-control; it does not work that way. (Not to say that smartphone addiction is worse than those addictions. It’s just to say that the response does not work, because they’re both designed to be addictive.) Therefore, like people who are addicted to various other things, we too should be working to separate ourselves and create healthier relationships with our phones and technology as a whole. 
 
 ## _I Can’t Live Without (INSERT) App!_
